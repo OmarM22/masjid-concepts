@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masjid Al-Noor — Website Concepts</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b0d10;color:#ecebe7;font-family:Inter,system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(60% 50% at 15% 0%,rgba(212,175,106,.16),transparent 70%),radial-gradient(50% 50% at 100% 30%,rgba(14,74,58,.35),transparent 70%),radial-gradient(50% 40% at 50% 110%,rgba(226,103,63,.18),transparent 70%);pointer-events:none}
+.wrap{width:min(1320px,92vw);margin:0 auto;position:relative}
+header{padding:90px 0 60px;text-align:center}
+.ar{font-family:Amiri,serif;font-size:1.8rem;color:#d4af6a}
+h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(3rem,7vw,6rem);line-height:1;letter-spacing:-.02em;margin:.6rem 0 1.2rem}
+h1 em{color:#d4af6a}
+header p{color:#9b9a96;max-width:56ch;margin:0 auto;font-size:1.08rem;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;padding-bottom:80px}
+.c{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);border-radius:26px;overflow:hidden;transition:.5s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;opacity:0;transform:translateY(40px);animation:in 1s cubic-bezier(.2,.8,.2,1) forwards}
+.c:nth-child(2){animation-delay:.12s}.c:nth-child(3){animation-delay:.24s}
+@keyframes in{to{opacity:1;transform:none}}
+.c:hover{transform:translateY(-10px);border-color:var(--a);box-shadow:0 40px 80px -40px var(--a)}
+.shot{position:relative;aspect-ratio:16/11;overflow:hidden;background:#000}
+.shot iframe{position:absolute;top:0;left:0;width:1440px;height:990px;border:0;transform-origin:0 0;pointer-events:none}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 70%,rgba(0,0,0,.35))}
+.num{position:absolute;top:1rem;left:1rem;z-index:2;font-size:.72rem;font-weight:600;letter-spacing:.14em;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);padding:.4rem .8rem;border-radius:100px}
+.body{padding:1.6rem 1.7rem 1.8rem;display:flex;flex-direction:column;gap:.8rem;flex:1}
+.body h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:2.4rem;line-height:1}
+.body h2 small{font-family:Inter;font-size:.8rem;color:var(--a);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:.4rem}
+.body p{color:#a3a29e;font-size:.95rem;line-height:1.6}
+.sw{display:flex;gap:.4rem}.sw i{width:26px;height:26px;border-radius:50%;border:2px solid rgba(255,255,255,.15)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem}.tags span{font-size:.75rem;padding:.3rem .7rem;border-radius:100px;background:rgba(255,255,255,.06)}
+.open{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding:1rem 1.3rem;border-radius:100px;background:var(--a);color:var(--t);font-weight:600;text-decoration:none;transition:.3s}
+.open:hover{filter:brightness(1.1)}
+footer{text-align:center;color:#6d6c68;font-size:.85rem;padding:0 0 50px;line-height:1.7}
+@media(max-width:1000px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="ar">بِسْمِ ٱللَّٰهِ</div>
+  <h1>Three directions for <em>Masjid Al-Noor</em></h1>
+  <p>Each concept is a fully working, interactive homepage — with live prayer times, photos and video. Open each one, scroll through, and pick the direction that feels right. Real photos, name and details will be added after selection.</p>
+</header>
+<main class="wrap grid">
+  <article class="c" style="--a:#d4af6a;--t:#1a1305">
+    <div class="shot"><span class="num">CONCEPT 01</span><iframe src="noor/" loading="lazy" title="Concept 1 preview" tabindex="-1"></iframe></div>
+    <div class="body">
+      <h2><small>Cinematic · Dark &amp; Gold</small>Noor</h2>
+      <p>Majestic and premium. Full-screen film hero, gold Arabic calligraphy, a live prayer bar and an elegant donation campaign. Feels like a grand landmark.</p>
+      <div class="sw"><i style="background:#07090f"></i><i style="background:#131a29"></i><i style="background:#d4af6a"></i><i style="background:#f1d9a4"></i></div>
+      <div class="tags"><span>Video hero</span><span>Live countdown</span><span>Video popup</span><span>Drag gallery</span></div>
+      <a class="open" href="noor/">Open concept <span>→</span></a>
+    </div>
+  </article>
+  <article class="c" style="--a:#2f8f74;--t:#fff">
+    <div class="shot"><span class="num">CONCEPT 02</span><iframe src="sakina/" loading="lazy" title="Concept 2 preview" tabindex="-1"></iframe></div>
+    <div class="body">
+      <h2><small>Editorial · Light &amp; Emerald</small>Sakina</h2>
+      <p>Calm, modern and refined. Arch-shaped video frames inspired by mihrab architecture, a bento dashboard of essentials, and magazine-style typography.</p>
+      <div class="sw"><i style="background:#fbf8f2"></i><i style="background:#e9dfcc"></i><i style="background:#0e4a3a"></i><i style="background:#b8893e"></i></div>
+      <div class="tags"><span>Arch video</span><span>Bento grid</span><span>Hover reels</span><span>Lightbox</span></div>
+      <a class="open" href="sakina/">Open concept <span>→</span></a>
+    </div>
+  </article>
+  <article class="c" style="--a:#e2673f;--t:#fff">
+    <div class="shot"><span class="num">CONCEPT 03</span><iframe src="ummah/" loading="lazy" title="Concept 3 preview" tabindex="-1"></iframe></div>
+    <div class="body">
+      <h2><small>Community · Bold &amp; Vibrant</small>Ummah</h2>
+      <p>Friendly, energetic and family-first. Filterable weekly schedule, Ramadan countdown, donation impact slider, first-visit guide — plus a dark mode.</p>
+      <div class="sw"><i style="background:#f6f3ec"></i><i style="background:#0b5c63"></i><i style="background:#e2673f"></i><i style="background:#f4b740"></i></div>
+      <div class="tags"><span>Dark mode</span><span>Prayer ring</span><span>Impact slider</span><span>Reels</span></div>
+      <a class="open" href="ummah/">Open concept <span>→</span></a>
+    </div>
+  </article>
+</main>
+<footer>Concept previews · Placeholder name, address and stock media (Unsplash / Pexels) · Prayer times calculated live for Austin, TX (ISNA)</footer>
+<script>
+const fit=()=>document.querySelectorAll('.shot').forEach(s=>{const f=s.querySelector('iframe');f.style.transform=`scale(${s.clientWidth/1440})`});
+addEventListener('resize',fit);fit();
+</script>
+</body>
+</html>

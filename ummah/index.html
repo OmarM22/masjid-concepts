@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al-Noor Community Center — Faith. Family. Future.</title>
+<meta name="description" content="Al-Noor Islamic Community Center in Austin, Texas: prayer, programs for every age, and ways to get involved.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.dataset.theme=localStorage.getItem('ummah-theme')||'light'</script>
+<style>
+:root{--bg:#f6f3ec;--card:#ffffff;--soft:#ece6da;--ink:#122023;--mute:#5f6b6d;--line:rgba(18,32,35,.1);
+--teal:#0b5c63;--teal2:#127b84;--coral:#e2673f;--sun:#f4b740;--mint:#cfe8df;--peach:#fbe0d3;--lemon:#fcefc9;
+--disp:'Bricolage Grotesque',system-ui,sans-serif;--sans:'Manrope',system-ui,sans-serif;--ar:'Amiri',serif;--r:30px}
+[data-theme=dark]{--bg:#0c1315;--card:#141e21;--soft:#1b272a;--ink:#eef3f1;--mute:#93a2a4;--line:rgba(255,255,255,.09);
+--teal:#2fb0b6;--teal2:#4fc8cd;--mint:#16302c;--peach:#3a2219;--lemon:#33290f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden;transition:background .5s,color .5s;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1300px,93vw);margin:0 auto}
+h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.035em;line-height:.95}
+h2{font-size:clamp(2.6rem,6vw,5.2rem)}
+.hl{color:var(--coral)}
+.chip{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;padding:.45rem .95rem;border-radius:100px;background:var(--card);border:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.6rem;border-radius:100px;font-weight:700;font-size:.95rem;border:0;cursor:pointer;transition:.3s cubic-bezier(.2,.8,.2,1);font-family:var(--sans)}
+.btn-coral{background:var(--coral);color:#fff}.btn-coral:hover{transform:translateY(-3px) rotate(-1deg);box-shadow:0 14px 30px -10px var(--coral)}
+.btn-dark{background:var(--ink);color:var(--bg)}.btn-dark:hover{transform:translateY(-3px)}
+.btn-glass{background:rgba(255,255,255,.18);color:#fff;backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.3)}.btn-glass:hover{background:rgba(255,255,255,.3)}
+
+/* nav */
+nav{position:fixed;top:16px;left:0;right:0;z-index:60;transition:.4s}
+nav .pill{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:100px;padding:.5rem .55rem .5rem 1.2rem;box-shadow:0 10px 40px -20px rgba(0,0,0,.3)}
+.logo{display:flex;align-items:center;gap:.6rem;font-family:var(--disp);font-weight:800;font-size:1.2rem;letter-spacing:-.03em}
+.logo i{width:38px;height:38px;border-radius:12px;background:var(--teal);display:grid;place-items:center;font-style:normal;color:#fff;font-family:var(--ar);font-size:1.3rem;transform:rotate(-6deg)}
+.menu{display:flex;gap:.3rem}
+.menu a{padding:.6rem 1rem;border-radius:100px;font-weight:600;font-size:.9rem;transition:.25s}
+.menu a:hover{background:var(--soft)}
+.navr{display:flex;gap:.5rem;align-items:center}
+.theme{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--soft);cursor:pointer;font-size:1.1rem;display:grid;place-items:center;transition:.4s;color:var(--ink)}
+.theme:hover{transform:rotate(25deg)}
+nav .btn{padding:.8rem 1.3rem}
+
+/* hero */
+.hero{padding:96px 1.2vw 0}
+.stage{position:relative;border-radius:40px;overflow:hidden;min-height:calc(100vh - 110px);display:grid;grid-template-columns:1.4fr 1fr;align-items:end;gap:2rem;padding:4rem;color:#fff}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.stage::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,22,25,.85),rgba(6,22,25,.2) 70%),linear-gradient(0deg,rgba(6,22,25,.7),transparent 50%)}
+.stage .chip{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.25);color:#fff;backdrop-filter:blur(8px)}
+.stage h1{font-size:clamp(3.6rem,9vw,9.2rem);margin:1.4rem 0 1.4rem}
+.stage h1 .w{display:inline-block;opacity:0;transform:translateY(60px) rotate(4deg);animation:pop .9s cubic-bezier(.2,.9,.2,1.2) forwards}
+.stage h1 .w:nth-child(2){animation-delay:.15s;color:var(--sun)}.stage h1 .w:nth-child(3){animation-delay:.3s}
+@keyframes pop{to{opacity:1;transform:none}}
+.stage p{font-size:1.15rem;max-width:44ch;opacity:.88;margin-bottom:2rem}
+.stage .ctas{display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* prayer widget */
+.pw{background:rgba(255,255,255,.94);color:#122023;border-radius:var(--r);padding:1.6rem;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);animation:pop 1s .5s both}
+[data-theme=dark] .pw{background:rgba(20,30,33,.92);color:var(--ink)}
+.pw .top{display:flex;gap:1.2rem;align-items:center}
+.ringw{position:relative;width:118px;height:118px;flex:0 0 auto}
+.ringw svg{transform:rotate(-90deg)}
+.ringw circle{fill:none;stroke-width:10}
+.ringw .bg{stroke:rgba(11,92,99,.12)}
+.ringw .fg{stroke:url(#g);stroke-linecap:round;transition:stroke-dashoffset 1s}
+.ringw .c{position:absolute;inset:0;display:grid;place-items:center;text-align:center;line-height:1.1}
+.ringw .c b{font-family:var(--disp);font-size:1.45rem;font-variant-numeric:tabular-nums}
+.ringw .c small{font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.pw h3{font-size:2rem}
+.pw .sub{font-size:.85rem;color:var(--mute)}
+.pw .rows{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:1.3rem}
+.pw .rows div{background:var(--soft);border-radius:16px;padding:.7rem .8rem}
+[data-theme=light] .pw .rows div{background:#f1ede4}
+.pw .rows div small{font-size:.7rem;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+.pw .rows div b{display:block;font-family:var(--disp);font-size:1.15rem;font-weight:600}
+.pw .rows div.on{background:var(--coral)!important;color:#fff}.pw .rows div.on small{color:rgba(255,255,255,.8)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.2rem 0 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem 1.8rem;display:flex;align-items:center;gap:1.2rem}
+.stat .ic{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:1.6rem;flex:0 0 auto}
+.stat b{font-family:var(--disp);font-size:2.3rem;line-height:1;display:block}
+.stat span{font-size:.88rem;color:var(--mute)}
+
+section{padding:120px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:3rem}
+.head p{max-width:42ch;color:var(--mute);font-size:1.05rem}
+
+/* schedule */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.filters button{padding:.7rem 1.2rem;border-radius:100px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-family:var(--sans);font-weight:700;cursor:pointer;transition:.25s}
+.filters button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sched{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.ev{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem;display:flex;flex-direction:column;gap:.8rem;transition:.45s cubic-bezier(.2,.8,.2,1)}
+.ev:hover{transform:translateY(-6px) rotate(-.5deg);box-shadow:0 30px 50px -30px rgba(0,0,0,.4)}
+.ev.hide{display:none}
+.ev .when{display:flex;justify-content:space-between;align-items:center}
+.ev .day{font-family:var(--disp);font-weight:800;font-size:1rem;padding:.4rem .8rem;border-radius:12px}
+.ev .time{font-weight:700;color:var(--mute);font-size:.9rem}
+.ev h3{font-size:1.6rem;letter-spacing:-.02em}
+.ev p{color:var(--mute);font-size:.94rem}
+.ev .who{margin-top:auto;font-size:.8rem;font-weight:700;color:var(--teal)}
+.k-kids .day{background:var(--lemon)}.k-youth .day{background:var(--mint)}.k-sisters .day{background:var(--peach)}.k-adults .day{background:var(--soft)}
+
+/* reels */
+.reels{background:var(--ink);color:var(--bg);border-radius:48px;margin:0 1.2vw;overflow:hidden}
+[data-theme=dark] .reels{background:#060b0c;color:var(--ink)}
+.reels .head p{color:inherit;opacity:.65}
+.rrow{display:flex;gap:1rem;overflow-x:auto;padding:0 3.5vw 1rem;scroll-snap-type:x mandatory;scrollbar-width:none}
+.rrow::-webkit-scrollbar{display:none}
+.rc{flex:0 0 300px;height:520px;border-radius:28px;overflow:hidden;position:relative;scroll-snap-align:start;background:#000;transition:.5s}
+.rc:hover{transform:scale(1.02)}
+.rc video{width:100%;height:100%;object-fit:cover}
+.rc .meta{position:absolute;inset:auto 0 0 0;padding:1.4rem;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff}
+.rc .meta b{font-family:var(--disp);font-size:1.4rem;display:block;line-height:1.1}
+.rc .meta small{opacity:.75;font-size:.8rem}
+.rc .live{position:absolute;top:1rem;left:1rem;font-size:.7rem;font-weight:800;letter-spacing:.08em;background:var(--coral);color:#fff;padding:.3rem .6rem;border-radius:8px}
+
+/* ramadan */
+.ram{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.ramcard{border-radius:40px;padding:3.4rem;position:relative;overflow:hidden;min-height:480px;display:flex;flex-direction:column;justify-content:space-between}
+.ramcard.a{background:linear-gradient(150deg,#0b5c63,#073a3f);color:#fff}
+.ramcard.a::after{content:"";position:absolute;right:-70px;top:-70px;width:230px;height:230px;border-radius:50%;box-shadow:-30px 30px 0 0 var(--sun);opacity:.95}
+.ramcard .ar{font-family:var(--ar);font-size:2.6rem;color:var(--sun);position:relative;z-index:1}
+.ramcard h2{position:relative;z-index:1}
+.cdown{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;position:relative;z-index:1}
+.cdown div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:1rem;text-align:center;backdrop-filter:blur(6px)}
+.cdown b{font-family:var(--disp);font-size:2.8rem;display:block;line-height:1;font-variant-numeric:tabular-nums}
+.cdown small{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.ramcard.b{padding:0}
+.ramcard.b img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ramcard.b .tagz{position:absolute;left:2rem;bottom:2rem;right:2rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.ramcard.b .tagz span{background:rgba(255,255,255,.92);color:#122023;padding:.6rem 1rem;border-radius:100px;font-weight:700;font-size:.88rem;animation:float 4s ease-in-out infinite}
+.ramcard.b .tagz span:nth-child(2){animation-delay:.6s}.ramcard.b .tagz span:nth-child(3){animation-delay:1.2s}.ramcard.b .tagz span:nth-child(4){animation-delay:1.8s}
+@keyframes float{50%{transform:translateY(-6px)}}
+
+/* involve */
+.inv{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.ic3{border-radius:var(--r);padding:2.2rem;min-height:330px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:.5s cubic-bezier(.2,.8,.2,1)}
+.ic3:hover{transform:translateY(-8px)}
+.ic3 .emo{font-size:3rem;margin-bottom:auto}
+.ic3 h3{font-size:2rem;margin:1rem 0 .5rem}
+.ic3 p{color:var(--mute)}
+.ic3 .go{position:absolute;top:1.6rem;right:1.6rem;width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;transition:.4s}
+.ic3:hover .go{transform:rotate(-45deg);background:var(--coral);color:#fff}
+.c1{background:var(--mint)}.c2{background:var(--peach)}.c3{background:var(--lemon)}
+
+/* impact */
+.impact{background:var(--card);border:1px solid var(--line);border-radius:48px;padding:4rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.amt{font-family:var(--disp);font-size:clamp(4rem,9vw,7.5rem);font-weight:800;letter-spacing:-.05em;line-height:1;color:var(--teal)}
+.amt small{font-size:.35em;color:var(--mute);letter-spacing:0;font-weight:600}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:12px;border-radius:12px;background:linear-gradient(90deg,var(--coral) var(--p,30%),var(--soft) var(--p,30%));outline:0;margin:1.6rem 0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:#fff;border:6px solid var(--coral);cursor:grab;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:6px solid var(--coral);cursor:grab}
+.freq{display:flex;gap:.5rem;margin-bottom:1.4rem}
+.freq button{flex:1;padding:.8rem;border-radius:100px;border:1px solid var(--line);background:none;color:var(--ink);font-weight:700;font-family:var(--sans);cursor:pointer}
+.freq button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.outs{display:grid;gap:.8rem}
+.out{display:flex;align-items:center;gap:1.2rem;padding:1.3rem 1.5rem;border-radius:24px;background:var(--bg);border:1px solid var(--line)}
+.out .e{font-size:2rem}
+.out b{font-family:var(--disp);font-size:2rem;color:var(--coral);font-variant-numeric:tabular-nums;min-width:2.6ch;display:inline-block}
+.out span{color:var(--mute);font-size:.95rem}
+
+/* faq */
+.faqg{display:grid;grid-template-columns:1fr 1.4fr;gap:4rem}
+details{border-bottom:1px solid var(--line);padding:1.5rem 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-family:var(--disp);font-weight:600;font-size:1.4rem;letter-spacing:-.02em}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";width:40px;height:40px;border-radius:50%;background:var(--soft);display:grid;place-items:center;transition:.3s;flex:0 0 auto;font-family:var(--sans)}
+details[open] summary::after{transform:rotate(45deg);background:var(--coral);color:#fff}
+details p{color:var(--mute);margin-top:.8rem;max-width:60ch}
+
+footer{margin:0 1.2vw 1.2vw;border-radius:48px;background:var(--teal);color:#fff;padding:5rem 0 2rem;overflow:hidden;position:relative}
+[data-theme=dark] footer{background:#0a3b40}
+footer .mega{font-family:var(--disp);font-weight:800;font-size:clamp(4rem,14vw,14rem);letter-spacing:-.06em;line-height:.85;opacity:.95}
+footer .mega span{color:var(--sun)}
+footer .grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;margin-top:3rem}
+footer h4{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin-bottom:.8rem}
+footer li{list-style:none;margin:.4rem 0;font-weight:600}
+.nl{display:flex;background:rgba(255,255,255,.12);border-radius:100px;padding:5px}
+.nl input{flex:1;background:none;border:0;color:#fff;padding:0 1rem;font-family:var(--sans);outline:0}
+.nl input::placeholder{color:rgba(255,255,255,.6)}
+.copy{display:flex;justify-content:space-between;margin-top:3rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.18);font-size:.85rem;opacity:.7}
+
+.rv{opacity:0;transform:translateY(40px) scale(.98);transition:.9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+@media(max-width:1000px){
+  .menu{display:none}
+  .stage{grid-template-columns:1fr;padding:2rem;padding-top:6rem}
+  .stats{grid-template-columns:1fr 1fr}.sched,.inv{grid-template-columns:1fr}
+  .ram,.impact,.faqg{grid-template-columns:1fr}.impact{padding:2rem}.ramcard{padding:2rem;min-height:420px}
+  footer .grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:1rem;gap:.7rem;flex-direction:column;align-items:flex-start}.stat .ic{width:44px;height:44px;font-size:1.2rem}.stat b{font-size:1.8rem}
+  .cdown{grid-template-columns:repeat(4,minmax(0,1fr))}.cdown div{padding:.7rem .2rem}.cdown b{font-size:1.8rem}
+  .pw .rows{grid-template-columns:repeat(2,minmax(0,1fr))}.stage h1{font-size:3.4rem}.impact .amt{font-size:4rem}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap pill">
+  <a href="#" class="logo"><i>ن</i>Al-Noor</a>
+  <div class="menu"><a href="#week">This Week</a><a href="#reels">Watch</a><a href="#ramadan">Ramadan</a><a href="#involve">Get Involved</a><a href="#faq">First Visit</a></div>
+  <div class="navr"><button class="theme" id="theme" aria-label="Toggle dark mode">☾</button><a href="#give" class="btn btn-coral">Give</a></div>
+</div></nav>
+
+<header class="hero">
+  <div class="stage">
+    <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1567712595315-545da0d341b2?w=1600&q=70&auto=format"><source src="https://videos.pexels.com/video-files/36222459/15361754_1920_1080_60fps.mp4" type="video/mp4"></video>
+    <div>
+      <span class="chip">📍 Austin, TX · Open daily 5 AM – 11 PM</span>
+      <h1><span class="w">Faith.</span> <span class="w">Family.</span> <span class="w">Future.</span></h1>
+      <p>Al-Noor is more than a mosque — it's where Austin's Muslim community prays, learns, plays and serves together. Everyone is welcome here.</p>
+      <div class="ctas"><a href="#week" class="btn btn-coral">See this week →</a><a href="#faq" class="btn btn-glass">First time? Start here</a></div>
+    </div>
+    <div class="pw">
+      <div class="top">
+        <div class="ringw">
+          <svg width="118" height="118" viewBox="0 0 118 118"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e2673f"/><stop offset="1" stop-color="#f4b740"/></linearGradient></defs><circle class="bg" cx="59" cy="59" r="50"/><circle class="fg" id="ringfg" cx="59" cy="59" r="50" stroke-dasharray="314.16" stroke-dashoffset="314.16"/></svg>
+          <div class="c"><div><b id="rcd">--:--</b><br><small>until</small></div></div>
+        </div>
+        <div><span class="sub" id="pwDate">Today</span><h3 id="pwName">—</h3><span class="sub" id="pwTime">—</span></div>
+      </div>
+      <div class="rows" id="pwRows"></div>
+    </div>
+  </div>
+  <div class="wrap stats">
+    <div class="stat rv"><div class="ic" style="background:var(--mint)">🕌</div><div><b>5×</b><span>daily prayers</span></div></div>
+    <div class="stat rv d1"><div class="ic" style="background:var(--peach)">👨‍👩‍👧</div><div><b>2.5k</b><span>families</span></div></div>
+    <div class="stat rv d2"><div class="ic" style="background:var(--lemon)">📖</div><div><b>350</b><span>students</span></div></div>
+    <div class="stat rv d3"><div class="ic" style="background:var(--soft)">🤝</div><div><b>600+</b><span>volunteers</span></div></div>
+  </div>
+</header>
+
+<section id="week">
+  <div class="wrap">
+    <div class="head"><div><span class="chip rv">🗓️ Happening this week</span><h2 class="rv d1" style="margin-top:1rem">Something for <span class="hl">everyone</span>.</h2></div><p class="rv d2">Filter by who it's for. Every program is free unless noted — just show up.</p></div>
+    <div class="filters rv" id="filters"><button class="on" data-f="all">All</button><button data-f="kids">🧒 Kids</button><button data-f="youth">🏀 Youth</button><button data-f="sisters">🌸 Sisters</button><button data-f="adults">📚 Adults</button></div>
+    <div class="sched" id="sched">
+      <article class="ev k-adults rv"><div class="when"><span class="day">MON</span><span class="time">After Isha</span></div><h3>Tafsir Circle</h3><p>Verse-by-verse study of Surah Al-Kahf with Imam Yusuf.</p><span class="who">Adults · Main Hall</span></article>
+      <article class="ev k-sisters rv d1"><div class="when"><span class="day">TUE</span><span class="time">10:30 AM</span></div><h3>Sisters' Halaqa &amp; Brunch</h3><p>Weekly gathering with childcare provided.</p><span class="who">Sisters · Room 4</span></article>
+      <article class="ev k-youth rv d2"><div class="when"><span class="day">WED</span><span class="time">6:00 PM</span></div><h3>Youth Basketball League</h3><p>Ages 12–18. Pray Maghrib together, then play.</p><span class="who">Youth · Gym</span></article>
+      <article class="ev k-kids rv"><div class="when"><span class="day">THU</span><span class="time">5:00 PM</span></div><h3>Little Muslims Story Time</h3><p>Prophet stories, crafts and snacks for ages 3–7.</p><span class="who">Kids · Library</span></article>
+      <article class="ev k-youth rv d1"><div class="when"><span class="day">FRI</span><span class="time">8:00 PM</span></div><h3>Friday Night Live</h3><p>Talks, games and pizza for high schoolers and college students.</p><span class="who">Youth · Youth Center</span></article>
+      <article class="ev k-kids rv d2"><div class="when"><span class="day">SAT</span><span class="time">9:00 AM</span></div><h3>Weekend Quran School</h3><p>Quran, Arabic &amp; Islamic studies — Spring enrollment open.</p><span class="who">Kids · Classrooms</span></article>
+      <article class="ev k-adults rv"><div class="when"><span class="day">SAT</span><span class="time">11:00 AM</span></div><h3>Food Pantry</h3><p>Serving 300+ local families every week. Volunteers needed!</p><span class="who">Everyone · Parking Lot</span></article>
+      <article class="ev k-sisters rv d1"><div class="when"><span class="day">SUN</span><span class="time">2:00 PM</span></div><h3>Arabic for Beginners</h3><p>Read the Quran in 12 weeks. Small classes, friendly pace.</p><span class="who">Sisters · Room 2</span></article>
+      <article class="ev k-adults rv d2"><div class="when"><span class="day">SUN</span><span class="time">4:00 PM</span></div><h3>Open House &amp; Tour</h3><p>Curious about Islam? Come for tea, a tour and honest conversation.</p><span class="who">Everyone · Lobby</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="reels" id="reels">
+  <div class="wrap head"><div><span class="chip" style="background:rgba(255,255,255,.08);color:inherit;border-color:rgba(255,255,255,.15)">▶ Watch</span><h2 style="margin-top:1rem">Life at <span style="color:var(--sun)">Al-Noor</span></h2></div><p>Swipe through short films from our prayer hall, courtyard and evenings together.</p></div>
+  <div class="rrow" id="rrow">
+    <div class="rc"><span class="live">● NEW</span><video muted loop playsinline preload="metadata" src="https://videos.pexels.com/video-files/31696833/13506417_720_1280_30fps.mp4#t=0.3"></video><div class="meta"><b>Courtyard after Jumu'ah</b><small>0:32</small></div></div>
+    <div class="rc"><video muted loop playsinline preload="metadata" src="https://videos.pexels.com/video-files/35081857/14862024_1280_720_30fps.mp4#t=0.3"></video><div class="meta"><b>Quiet hours in the hall</b><small>0:24</small></div></div>
+    <div class="rc"><video muted loop playsinline preload="metadata" src="https://videos.pexels.com/video-files/37662251/15965674_1280_720_59fps.mp4#t=0.3"></video><div class="meta"><b>The great chandelier</b><small>0:18</small></div></div>
+    <div class="rc"><video muted loop playsinline preload="metadata" src="https://videos.pexels.com/video-files/20363307/20363307-hd_1280_720_60fps.mp4#t=0.3"></video><div class="meta"><b>Maghrib skies</b><small>0:20</small></div></div>
+    <div class="rc"><video muted loop playsinline preload="metadata" src="https://videos.pexels.com/video-files/36222459/15361751_1280_720_60fps.mp4#t=0.3"></video><div class="meta"><b>Evening lights</b><small>0:27</small></div></div>
+  </div>
+</section>
+
+<section id="ramadan">
+  <div class="wrap ram">
+    <div class="ramcard a rv">
+      <div><div class="ar">رمضان كريم</div><h2 style="margin-top:.6rem">Ramadan is<br>almost here.</h2><p style="opacity:.8;margin-top:1rem;max-width:36ch">Nightly iftars for 600 guests, Taraweeh with guest qaris, and our famous Laylatul Qadr night program.</p></div>
+      <div class="cdown"><div><b id="rd">00</b><small>Days</small></div><div><b id="rh">00</b><small>Hours</small></div><div><b id="rm">00</b><small>Mins</small></div><div><b id="rs">00</b><small>Secs</small></div></div>
+    </div>
+    <div class="ramcard b rv d1"><img src="https://images.unsplash.com/photo-1584650605024-7344812fa167?w=1100&q=70&auto=format" alt="Ramadan lantern"><div class="tagz"><span>🌙 Nightly Iftar</span><span>🕌 Taraweeh</span><span>✨ Itikaf</span><span>🎁 Eid Bazaar</span></div></div>
+  </div>
+</section>
+
+<section id="involve" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><span class="chip rv">🙌 Get involved</span><h2 class="rv d1" style="margin-top:1rem">Find your <span class="hl">place</span>.</h2></div></div>
+    <div class="inv">
+      <a href="#" class="ic3 c1 rv"><span class="go">→</span><span class="emo">🥘</span><h3>Volunteer</h3><p>Food pantry, iftar crew, parking team, tutoring — two hours a month makes a difference.</p></a>
+      <a href="#" class="ic3 c2 rv d1"><span class="go">→</span><span class="emo">🎓</span><h3>Enroll a Student</h3><p>Weekend school, Hifz and summer camp. Scholarships available for every family.</p></a>
+      <a href="#" class="ic3 c3 rv d2"><span class="go">→</span><span class="emo">💍</span><h3>Services</h3><p>Nikah ceremonies, funeral support, counseling and zakat assistance.</p></a>
+    </div>
+  </div>
+</section>
+
+<section id="give" style="padding-top:0">
+  <div class="wrap impact rv">
+    <div>
+      <span class="chip">💚 See your impact</span>
+      <h2 style="margin:1rem 0 1.4rem;font-size:clamp(2.2rem,4.4vw,3.8rem)">Slide to see what your gift does.</h2>
+      <div class="freq"><button class="on" data-m="1">One-time</button><button data-m="12">Monthly × 12</button></div>
+      <div class="amt">$<span id="amt">100</span><small id="per"></small></div>
+      <input type="range" id="slider" min="10" max="1000" step="10" value="100" aria-label="Donation amount">
+      <a href="#" class="btn btn-coral" id="giveBtn">Give $100 →</a>
+    </div>
+    <div class="outs">
+      <div class="out"><span class="e">🍲</span><div><b id="o1">0</b> <span>iftar meals served during Ramadan</span></div></div>
+      <div class="out"><span class="e">📖</span><div><b id="o2">0</b> <span>weeks of Quran school for a child</span></div></div>
+      <div class="out"><span class="e">🛒</span><div><b id="o3">0</b> <span>grocery bags for local families</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap faqg">
+    <div><span class="chip rv">👋 First visit</span><h2 class="rv d1" style="margin-top:1rem">New here? <span class="hl">Welcome.</span></h2><p class="rv d2" style="color:var(--mute);margin-top:1rem">Everything you need to know before you walk through our doors.</p>
+      <img class="rv d3" src="https://images.unsplash.com/photo-1761639935588-2e35e79f613f?w=800&q=70&auto=format" alt="" style="border-radius:var(--r);margin-top:2rem;height:300px;width:100%;object-fit:cover"></div>
+    <div class="rv d1">
+      <details open><summary>Can non-Muslims visit?</summary><p>Absolutely. Our doors are open to everyone. Join a Sunday open house or simply stop by — our greeters will show you around.</p></details>
+      <details><summary>What should I wear?</summary><p>Modest, comfortable clothing. Women are asked to cover their hair inside the prayer hall; we keep scarves at the front desk if you need one.</p></details>
+      <details><summary>Where do I park?</summary><p>Free parking is available in our main lot and the overflow lot on 42nd Street. On Fridays, please use the shuttle from Crescent Plaza.</p></details>
+      <details><summary>Is there a place for children?</summary><p>Yes — a supervised kids' room is open during Jumu'ah and all major programs.</p></details>
+      <details><summary>Are Jumu'ah khutbahs in English?</summary><p>Yes. Both Friday sermons (1:15 PM and 2:15 PM) are delivered in English with a short Arabic opening.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="mega">Al-Noor<span>.</span></div>
+    <div class="grid">
+      <div><h4>Stay in the loop</h4><form class="nl" onsubmit="event.preventDefault();this.querySelector('button').textContent='You\'re in ✓'"><input type="email" placeholder="you@email.com" required aria-label="Email"><button class="btn btn-coral">Subscribe</button></form></div>
+      <div><h4>Visit</h4><ul><li>4200 Crescent Ave</li><li>Austin, TX 78701</li></ul></div>
+      <div><h4>Contact</h4><ul><li>(512) 555-0142</li><li>salam@alnoor-masjid.org</li></ul></div>
+      <div><h4>Social</h4><ul><li>Instagram</li><li>YouTube</li><li>TikTok</li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 Al-Noor Islamic Community Center · 501(c)(3)</span><span>Concept 03 — “Ummah”</span></div>
+  </div>
+</footer>
+
+<script src="../assets/prayer.js"></script>
+<script>
+// theme
+const tb=document.getElementById('theme');const setT=t=>{document.documentElement.dataset.theme=t;tb.textContent=t==='dark'?'☀':'☾';localStorage.setItem('ummah-theme',t)};
+setT(document.documentElement.dataset.theme);tb.onclick=()=>setT(document.documentElement.dataset.theme==='dark'?'light':'dark');
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// prayer widget with progress ring
+const C=314.16;
+MasjidPrayer.start((d,nx)=>{
+  const ps=d.list.filter(p=>p.name!=='Sunrise');
+  const i=ps.findIndex(p=>p.name===nx.name);const prev=ps[(i-1+ps.length)%ps.length];
+  let span=nx.secs/60+0;let total=(ps[i].min-prev.min+1440)%1440||1440;
+  const frac=Math.min(1,Math.max(0,1-(nx.secs/60)/total));
+  document.getElementById('ringfg').style.strokeDashoffset=C*(1-frac);
+  document.getElementById('rcd').textContent=(+nx.h?nx.h+':':'')+nx.m+(+nx.h?'':':'+nx.s);
+  pwName.textContent=nx.name;pwTime.textContent='Adhan '+nx.time+' · Iqamah '+ps[i].iqama;
+  pwDate.textContent=d.hijri||d.greg;
+  pwRows.innerHTML=ps.map(p=>`<div class="${p.name===nx.name?'on':''}"><small>${p.name}</small><b>${p.time}</b></div>`).join('')+`<div><small>Jumu'ah</small><b>1:15 PM</b></div>`;
+});
+
+// filters
+document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('#sched .ev').forEach(ev=>{const show=b.dataset.f==='all'||ev.classList.contains('k-'+b.dataset.f);ev.classList.toggle('hide',!show);if(show){ev.classList.remove('in');requestAnimationFrame(()=>ev.classList.add('in'))}});
+});
+
+// reels autoplay in view
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;e.isIntersecting?v.play().catch(()=>{}):v.pause()}),{threshold:.5});
+document.querySelectorAll('.rc video').forEach(v=>vio.observe(v));
+
+// ramadan countdown (expected start, update yearly)
+const RAMADAN=new Date('2027-02-08T00:00:00-06:00');
+const pad=n=>String(n).padStart(2,'0');
+setInterval(function t(){let s=Math.max(0,(RAMADAN-new Date())/1000);rd.textContent=Math.floor(s/86400);rh.textContent=pad(Math.floor(s%86400/3600));rm.textContent=pad(Math.floor(s%3600/60));rs.textContent=pad(Math.floor(s%60));return t}(),1000);
+
+// impact slider
+let mult=1;const sl=document.getElementById('slider');
+const anim={};const tween=(id,to)=>{const el=document.getElementById(id);const from=+el.textContent.replace(/,/g,'')||0;cancelAnimationFrame(anim[id]);const t0=performance.now();const f=n=>{const p=Math.min(1,(n-t0)/500);el.textContent=Math.round(from+(to-from)*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)anim[id]=requestAnimationFrame(f)};anim[id]=requestAnimationFrame(f)};
+function upd(){const v=+sl.value;const tot=v*mult;sl.style.setProperty('--p',((v-10)/990*100)+'%');amt.textContent=v.toLocaleString();per.textContent=mult>1?' /month':'';giveBtn.textContent=`Give $${v.toLocaleString()}${mult>1?'/mo':''} →`;
+  tween('o1',Math.floor(tot/5));tween('o2',Math.floor(tot/15));tween('o3',Math.floor(tot/25))}
+sl.oninput=upd;document.querySelectorAll('.freq button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.freq button').forEach(x=>x.classList.toggle('on',x===b));mult=+b.dataset.m;upd()});upd();
+</script>
+</body>
+</html>
